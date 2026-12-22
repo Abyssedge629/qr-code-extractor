@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "二维码链接提取助手",
+  "version": "2.0.0",
+  "description": "点图标即截图，框选二维码，自动提取链接与提取码（支持各类网盘和任意链接）。",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "action": {
+    "default_title": "截图识别二维码",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
